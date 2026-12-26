@@ -1,7 +1,5 @@
 # Hi, I'm Adam Nash
 
-I like taking a messy question, finding the data for it, and seeing if what everybody assumes is actually true.
-
 Right now I work on strategic sourcing for the City of New York, where I use Python and Excel to analyze how the city buys its technology. I finished my MS in Data Science at St. John's in December 2026 (degree conferral January 29, 2027), and my BS was in Computer Science. I'm from Brooklyn and a big sports fan, so a lot of my projects are about New York, baseball, or basketball.
 
 **Tools:** Python, R, SQL, PySpark, pandas, scikit-learn, Excel and Power Query
